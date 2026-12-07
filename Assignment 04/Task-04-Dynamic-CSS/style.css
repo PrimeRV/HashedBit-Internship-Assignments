@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+/* ── Text display div ── */
+.text-here {
+    font-size: 55px;
+    padding: 24px 30px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    min-height: 80px;
+    display: inline-block;
+}
+
+/* ── Controls panel ── */
+.controls {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px 24px;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.control-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.control-row label {
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 100px;
+    color: #555;
+}
+
+.control-row input[type="text"] {
+    padding: 7px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 160px;
+}
+
+.control-row input[type="range"] {
+    width: 200px;
+    cursor: pointer;
+}
+
+.control-row select {
+    padding: 7px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ── General button style ── */
+button {
+    padding: 8px 18px;
+    font-size: 14px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* ── Active state for style toggle buttons ── */
+.stylebt.active {
+    background-color: #4a90d9;
+}
+
+/* ── CSS properties output paragraph ── */
+#css-props {
+    background-color: #1e1e1e;
+    color: #00ff99;
+    font-family: monospace;
+    font-size: 14px;
+    padding: 16px 20px;
+    border-radius: 8px;
+    white-space: pre-line;
+    max-width: 600px;
+    min-height: 40px;
+}

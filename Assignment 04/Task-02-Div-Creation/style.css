@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: #f4f4f4;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ── Input controls row ── */
+.controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    align-items: center;
+}
+
+.controls input {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 140px;
+}
+
+.controls button {
+    padding: 8px 20px;
+    font-size: 14px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background-color: #555;
+}
+
+/* ── Container that holds all created divs ── */
+#container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px;
+    min-height: 80px;
+    background-color: #ffffff;
+    border: 2px dashed #cccccc;
+    border-radius: 8px;
+}
+
+/* ── Style applied to every dynamically created div ── */
+.created-div {
+    background-color: #4a90d9;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
