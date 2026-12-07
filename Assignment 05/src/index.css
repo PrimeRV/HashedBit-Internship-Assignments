@@ -1,0 +1,127 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #101214;
+    font-family: 'Inter', sans-serif;
+    color: #e0e0e0;
+}
+
+.calculator {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1.6rem;
+    color: #00C9A7;
+    letter-spacing: 0.5px;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.input-group label {
+    font-size: 0.85rem;
+    color: #a0a0a0;
+}
+
+.input-group input {
+    padding: 0.7rem 1rem;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.07);
+    color: #e0e0e0;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+    border-color: #00C9A7;
+}
+
+.input-group input::placeholder {
+    color: #555;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+}
+
+.buttons button {
+    padding: 0.75rem;
+    border: none;
+    border-radius: 8px;
+    background: #00C9A7;
+    color: #101214;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.buttons button:hover {
+    background: #00b396;
+}
+
+.buttons button:active {
+    transform: scale(0.97);
+}
+
+.output {
+    background: rgba(0, 201, 167, 0.08);
+    border: 1px solid rgba(0, 201, 167, 0.25);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    text-align: center;
+}
+
+.output span {
+    font-size: 0.8rem;
+    color: #00C9A7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.output p {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 0.3rem;
+    color: #ffffff;
+    word-break: break-word;
+}
+
+@media (max-width: 500px) {
+    .calculator {
+        margin: 1rem;
+        padding: 2rem 1.2rem;
+    }
+}
