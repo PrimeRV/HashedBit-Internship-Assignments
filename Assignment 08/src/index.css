@@ -1,0 +1,280 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #0a0a0f;
+    font-family: 'Inter', sans-serif;
+    color: #e0e0e0;
+}
+
+/* ── Layout ── */
+.page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 20px;
+}
+
+.page.center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: 20px;
+    text-align: center;
+}
+
+/* ── Header ── */
+.site-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.site-header h1 {
+    font-size: 2.4rem;
+    color: #f5c518;
+    letter-spacing: 1px;
+}
+
+.site-header p {
+    color: #888;
+    margin-top: 6px;
+    font-size: 0.95rem;
+}
+
+/* ── Movie Grid ── */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.movie-card {
+    background: #16161e;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.movie-card:hover {
+    transform: translateY(-4px);
+    border-color: #f5c518;
+}
+
+.movie-card img {
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    display: block;
+}
+
+.movie-card-title {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #fff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ── Buttons ── */
+.btn {
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn:active { transform: scale(0.97); }
+
+.btn-primary {
+    background: #f5c518;
+    color: #0a0a0f;
+}
+
+.btn-primary:hover { background: #e0b310; }
+
+.btn-ghost {
+    background: rgba(255,255,255,0.07);
+    color: #ccc;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.btn-ghost:hover { background: rgba(255,255,255,0.12); }
+
+.full-width { width: 100%; margin-top: 8px; }
+
+.back-btn { margin-bottom: 24px; }
+
+/* ── Movie Details ── */
+.details-card {
+    display: flex;
+    gap: 40px;
+    background: #16161e;
+    border-radius: 14px;
+    padding: 32px;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.details-poster {
+    width: 260px;
+    min-width: 260px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.details-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.details-info h2 {
+    font-size: 1.9rem;
+    color: #fff;
+}
+
+.meta {
+    font-size: 0.9rem;
+    color: #aaa;
+    display: flex;
+    gap: 10px;
+}
+
+.meta span {
+    color: #f5c518;
+    font-weight: 600;
+    min-width: 70px;
+}
+
+.desc {
+    color: #bbb;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* ── Booking Form ── */
+.form-card {
+    max-width: 480px;
+    margin: 0 auto;
+    background: #16161e;
+    border-radius: 14px;
+    padding: 36px 32px;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.form-card h2 {
+    font-size: 1.6rem;
+    color: #fff;
+    margin-bottom: 6px;
+}
+
+.form-movie-name {
+    color: #f5c518;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.field label {
+    font-size: 0.85rem;
+    color: #aaa;
+    font-weight: 500;
+}
+
+.field input {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.05);
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.field input:focus { border-color: #f5c518; }
+.field input::placeholder { color: #555; }
+
+.field-error {
+    font-size: 0.8rem;
+    color: #ff6b6b;
+}
+
+/* ── Confirmation ── */
+.confirmation-card {
+    background: #16161e;
+    border-radius: 16px;
+    padding: 40px 36px;
+    max-width: 480px;
+    width: 100%;
+    border: 1px solid rgba(255,255,255,0.07);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.success-icon { font-size: 3rem; }
+
+.confirmation-card h2 {
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.booking-details {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 8px 0;
+}
+
+.booking-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.booking-row span { color: #aaa; }
+.booking-row strong { color: #f5c518; word-break: break-all; }
+
+.error-msg { color: #ff6b6b; font-size: 1rem; }
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+    .movie-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .movie-grid { grid-template-columns: repeat(2, 1fr); }
+    .details-card { flex-direction: column; }
+    .details-poster { width: 100%; min-width: unset; }
+}
+
+@media (max-width: 480px) {
+    .movie-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .form-card { padding: 24px 18px; }
+    .confirmation-card { padding: 28px 18px; }
+}
